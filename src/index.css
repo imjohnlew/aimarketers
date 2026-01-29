@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+@theme {
+  --color-primary: #3b82f6;
+  /* Changed to a professional Blue */
+  --color-primary-dark: #2563eb;
+  --color-secondary: #0f172a;
+  --font-sans: 'Inter', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+}
+
+body {
+  background-color: #020617;
+  /* Very dark slate */
+  color: #f8fafc;
+  font-family: 'Inter', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+strong {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Custom Utilities for clean glassmorphism */
+.glass-card {
+  background-color: rgba(30, 41, 59, 0.4);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  /* Finer border */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.glass-card:hover {
+  background-color: rgba(30, 41, 59, 0.6);
+  border-color: rgba(59, 130, 246, 0.4);
+  /* Blue hint on hover */
+}
+
+.btn-primary {
+  @apply bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 px-6 rounded-lg transition-all transform active:scale-95 shadow-lg shadow-blue-500/20;
+}
+
+.lesson-card-locked {
+  @apply opacity-50 grayscale cursor-not-allowed bg-slate-900 border border-slate-800;
+}
